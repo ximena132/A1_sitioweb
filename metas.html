@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Metas</title>
+        <link rel="stylesheet" type="text/css" href="estilo.css"
+
+    </head>
+    <body style="background-color: rgb(130, 125, 133);">
+        <h1>META EN MOVIMIENTO
+            <img src="imagenes/log.png" class="logo" width="90" height="90"></h1>
+        <nav>
+            <ul>
+                <li><a href="miruta.html">MI RUTA</a></li>
+                <li><a href="empezamos ahora.html">EMPEZAMOS AHORA</a></li>
+                <li><a href="nutricion.html">NUTRICION</a></li>
+                <li><a href="recomendaciones.html">RECOMENDACIONES</a></li>
+                <li><a href="metas.html">METAS</a></li>
+            </ul>
+
+    <center>
+
+<button onclick="cambiar(-1)">❮</button> 
+
+<img id="imagenSlider" src="imagenes/meta1.jpg.jpeg" width="800" height="500">
+
+<button onclick="cambiar(1)">❯</button>
+
+</center>
+
+<script>
+
+let fotos = [
+"imagenes/meta1.jpg.jpeg",
+"imagenes/meta2.jpg.jpeg",
+"imagenes/meta3.jpg.jpeg",
+"imagenes/meta4.jpg.jpeg",
+"imagenes/meta5.jpg.jpeg"
+];
+
+let actual = 0;
+
+function cambiar(n){
+
+actual += n;
+
+if(actual >= fotos.length){
+actual = 0;
+}
+
+if(actual < 0){
+actual = fotos.length - 1;
+}
+
+document.getElementById("imagenSlider").src = fotos[actual];
+
+}
+
+</script>
+  </body>
+</html>

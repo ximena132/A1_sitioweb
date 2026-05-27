@@ -1,0 +1,29 @@
+.tabla-dieta {
+    width: 100%;
+    border-collapse: collapse; /* Elimina el espacio doble entre bordes */
+    margin: 20px 0;
+    font-size: 18px;
+    text-align: left;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.tabla-dieta thead tr {
+    background-color: #4CAF50; /* Color verde saludable */
+    color: #ffffff;
+    text-align: middle;
+}
+
+.tabla-dieta th, .tabla-dieta td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+}
+
+/* Estilo para filas alternas (efecto cebra) */
+.tabla-dieta tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+/* Resaltar la fila al pasar el mouse */
+.tabla-dieta tbody tr:hover {
+    background-color: #e9f5e9;
+}

@@ -1,0 +1,12 @@
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding: 10px;
+    background: #333;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
